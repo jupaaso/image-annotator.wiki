@@ -91,7 +91,10 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: *The aim is to design and implement Image Annotator Web API (IA Web API) that creates database for images that needs to be annotated or labeled either for private or professional use. Image Annotator can be used to collect and manage images from web for professional or scientific purposes or even for master thesis studies. On private use IA Web API is valuable tool to organize, document and store photographs and most important memories easily for later use.
+Using the IA web API, you can easily view images and labels on IA Client Application. This can be extremely helpful to sample and examine your input data, submit changes in labels, or to visualize labels and annotations before submitting them further on AI workflow or database storage.  IA REST API makes it easy for beginners and experts to create image databases and annotation tables for machine learning models and pipelines created on desktop, web, or cloud. For private sector it provides possibility to create labeled photograph database before storage or later use.
+
+ Write here your description*
 
 ## Main concepts and relations
 ---
