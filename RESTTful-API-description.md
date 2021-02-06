@@ -251,8 +251,8 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 ## Resources allocation
 |**    Task    ** | **     Student      **|**Estimated time**|
 |:--------------: |:---------------------:|:----------------:|
-| Git setup       | Merja Kreivi-Kauppinen|  x h | 
-| Wiki update     | Merja Kreivi-Kauppinen|  x h | 
-| Studing subject | Nerja Kreivi-Kauppinen|  x h |
-| Git creation    | Juha Paaso            |  x h | 
-| Wiki update     | Juha Paaso            |  x h | 
+| Git setup       | Merja Kreivi-Kauppinen|   x h | 
+| Wiki update     | Merja Kreivi-Kauppinen|   x h | 
+| Studing subject | Nerja Kreivi-Kauppinen|   x h |
+| Git creation    | Juha Paaso            |10 x h | 
+| Wiki update     | Juha Paaso            |   x h | 
