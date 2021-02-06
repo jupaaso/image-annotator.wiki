@@ -149,17 +149,17 @@ Image Annotator Web API toolbox is an open-source software freely available at G
 
 Image Annotator REST API is valuable tool in data science or machine learning engineer toolbox. With IA REST API it is possible to collect image data from web or from folder on your own computer to SQL or non-SQL database. Image Annotator includes possibility to collect image data from defined webpage directly to database with IA WebCrawler API, or from Google with IA google REST API. With IA REST API it is possible to create new databases of images for classification purposes, act on resources, create new annotation tables as well as delete images and data from your own image database. For industrial and scientific purposes IA REST API includes possibility to create user account and utilize authentication.
 
-IA REST API communicates between IA Client Application and host server, and creates database for images, delivers operations and requests as well as creates new endpoints, parameters, bodies, and headers for delivered data and annotations. IA REST API delivers requests from IA Client application to the host server, and response from server to the client in json format.
+IA REST API communicates between IA Client Application and host server, and creates database for images, delivers operations and requests as well as creates new endpoints, parameters, bodies, and headers for delivered data and annotations. IA REST API delivers requests from IA Client application to the host server, and response from server to the client in JSON format.
 
 With Image Annotator Web API you can
-•	collect image data from Google with IA Google REST API
-•	collect image data from defined webpage with IA WebCrawler REST API
-•	gather images under studies from folder of own computer with IA Home REST API
-•	create new databases or data sets of specially interesting images
-•	collect, manage and annotate personal images with date, location and text labels
-•	annotate images with date, text and language, and for example polarizing positive-neutral-negative, or hate speech – not hate speech labels
-•	create an image dump to include all fetched images – you will never lose any image completely as  deleted images that are not used for annotation or labeling, as deleted images will be removed to IA Dump database used for backup
-•	IA Web API includes possibility to create user account and authentication
+* collect image data from Google with IA Google REST API
+* collect image data from defined webpage with IA WebCrawler REST API
+* gather images under studies from folder of own computer with IA Home REST API
+* create new databases or data sets of specially interesting images
+* collect, manage and annotate personal images with date, location and text labels
+* annotate images with date, text and language, and for example polarizing positive-neutral-negative, or hate speech – not hate speech labels
+* create an image dump to include all fetched images – you will never lose any image completely as  deleted images that are not used for annotation or labeling, as deleted images will be removed to IA Dump database used for backup
+* IA Web API includes possibility to create user account and authentication
 Write here your text and draw the diagram*
 
 
