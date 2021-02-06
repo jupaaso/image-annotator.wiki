@@ -164,6 +164,8 @@ Image Annotator Web API main concepts were introduced above: unique image that i
 
 ![Concepts and relations](https://drive.google.com/file/d/1RfJl779Nw1eJufpdODa3PcJq_8VsCFSX/view?usp=sharing)
 
+[Concepts and relations](https://drive.google.com/file/d/1RfJl779Nw1eJufpdODa3PcJq_8VsCFSX/view?usp=sharing)
+
 Write here your text and draw the diagram*
 
 
