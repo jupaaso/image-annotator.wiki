@@ -162,6 +162,8 @@ With Image Annotator Web API you can
 
 Image Annotator Web API main concepts were introduced above: unique image that is collected, annotation and label both for representing image states, store for images, and collection for representing numerous treated images with similar stages. All these concepts with relations are the essence of this IA REST API.
 
+![Concepts and relations](https://drive.google.com/file/d/1RfJl779Nw1eJufpdODa3PcJq_8VsCFSX/view?usp=sharing)
+
 Write here your text and draw the diagram*
 
 
