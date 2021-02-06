@@ -95,6 +95,9 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 Using the IA web API, you can easily view images and labels on IA Client Application. This can be extremely helpful to sample and examine your input data, submit changes in labels, or to visualize labels and annotations before submitting them further on AI workflow or database storage.  IA REST API makes it easy for beginners and experts to create image databases and annotation tables for machine learning models and pipelines created on desktop, web, or cloud. For private sector it provides possibility to create labeled photograph database before storage or later use.
 
+The core idea of the Image Annotator Web API is that it is helpful tool for user to create an image database either for private, scientific, or professional use. IA Client Application is image data visualization tool to be used by researchers and engineers to visualize, annotate, and label their image data to be used in ML experiments. IA REST API provides for students and researchers tools to collect and annotate images scrabbed from social media easily and fast. 
+
+Image Annotator Web API toolbox is an open-source software freely available at Github. It can be easily downloaded and installed from Github on python virtual environment on your own computer. IA REST API is RESTful API developed with Python, Flask, Flask-RESTful and Flask-SQLAlchemy.  
  Write here your description*
 
 ## Main concepts and relations
@@ -143,15 +146,13 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *The core idea of the Image Annotator Web API is that it is helpful tool for user to create an image database either for private, scientific, or professional use. IA Client Application is image data visualization tool to be used by researchers and engineers to visualize, annotate, and label their image data to be used in ML experiments. IA REST API provides for students and researchers tools to collect and annotate images scrabbed from social media easily and fast. 
+:pencil2: * Image Annotator REST API is valuable tool in data science or machine learning engineer toolbox. With IA REST API it is possible to collect image data from web or from folder on your own computer to SQL or non-SQL database. Image Annotator includes possibility to collect image data from defined webpage directly to database with IA WebCrawler API, or from Google with IA google REST API. With IA REST API it is possible to create new databases of images for classification purposes, act on resources, create new annotation tables as well as delete images and data from your own image database. For industrial and scientific purposes IA REST API includes possibility to create user account and utilize authentication.
 
-Image Annotator Web API toolbox is an open-source software freely available at Github. It can be easily downloaded and installed from Github on python virtual environment on your own computer. IA REST API is RESTful API developed with Python, Flask, Flask-RESTful and Flask-SQLAlchemy.
-
-Image Annotator REST API is valuable tool in data science or machine learning engineer toolbox. With IA REST API it is possible to collect image data from web or from folder on your own computer to SQL or non-SQL database. Image Annotator includes possibility to collect image data from defined webpage directly to database with IA WebCrawler API, or from Google with IA google REST API. With IA REST API it is possible to create new databases of images for classification purposes, act on resources, create new annotation tables as well as delete images and data from your own image database. For industrial and scientific purposes IA REST API includes possibility to create user account and utilize authentication.
+Images collected from sources, treated with AI REST API, and eventually stored are the main relations for this API.
 
 IA REST API communicates between IA Client Application and host server, and creates database for images, delivers operations and requests as well as creates new endpoints, parameters, bodies, and headers for delivered data and annotations. IA REST API delivers requests from IA Client application to the host server, and response from server to the client in JSON format.
 
-With Image Annotator Web API you can
+Annotator Web API main concepts are
 * collect image data from Google with IA Google REST API
 * collect image data from defined webpage with IA WebCrawler REST API
 * gather images under studies from folder of own computer with IA Home REST API
