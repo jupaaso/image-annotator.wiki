@@ -250,7 +250,16 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Olisko joku tallainen: https://prodi.gy/docs/api-interfaces   Write here your text*
+:pencil2: * Google Cloud's Vision API has resemblance with IA REST API. The Cloud Vision API is a REST API that uses HTTP POST operations to perform data analysis on images you send in the request. The API uses JSON for both requests and responses. Googles API offers powerful pre-trained machine learning models through REST and RPC APIs. Assign labels to images and quickly classify them into millions of predefined categories. Detect objects and faces, read printed and handwritten text, and build valuable metadata into your image catalog. All this is possible with it. 
+
+"Python Client for Google Cloud Vision" is a client to be used for googles services.
+[Python Client for for Google Cloud Vision](https://googleapis.dev/python/vision/latest/index.html)
+
+The cloud-based Microsoft Computer Vison REST API provides developers with access to advanced algorithms for processing images and returning information. By uploading an image or specifying an image URL, Microsoft Computer Vision algorithms can analyze visual content in different ways based on inputs and user choices. The Computer Vision API provides state-of-the-art algorithms to process images and return information. For example, it can be used to determine if an image contains mature content, or it can be used to find all the faces in an image. It also has other features like estimating dominant and accent colors, categorizing the content of images, and describing an image with complete English sentences. Additionally, it can also intelligently generate images thumbnails for displaying large images effectively. 
+
+Microsoft Azure Cognitive services are implemented as REST API's. Microsoft offers access to Microsoft Computer Vision service which is a client for using these services. 
+[Microsoft Computer Vision Client Interface](https://docs.microsoft.com/en-us/java/api/com.microsoft.azure.cognitiveservices.vision.computervision.computervisionclient?view=azure-java-stable)
+Write here your text*
 
 
 
