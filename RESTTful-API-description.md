@@ -97,8 +97,7 @@ Using the IA web API, you can easily view images and labels on IA Client Applica
 
 The core idea of the Image Annotator Web API is that it is helpful tool for user to create an image database either for private, scientific, or professional use. IA Client Application is image data visualization tool to be used by researchers and engineers to visualize, annotate, and label their image data to be used in ML experiments. IA REST API provides for students and researchers tools to collect and annotate images scrabbed from social media easily and fast. 
 
-Image Annotator Web API toolbox is an open-source software freely available at Github. It can be easily downloaded and installed from Github on python virtual environment on your own computer. IA REST API is RESTful API developed with Python, Flask, Flask-RESTful and Flask-SQLAlchemy.  
- Write here your description*
+Image Annotator Web API toolbox is an open-source software freely available at Github. It can be easily downloaded and installed from Github on python virtual environment on your own computer. IA REST API is RESTful API developed with Python, Flask, Flask-RESTful and Flask-SQLAlchemy.*
 
 ## Main concepts and relations
 ---
