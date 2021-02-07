@@ -271,4 +271,5 @@ Write here your text*
 | Wiki update     | Merja Kreivi-Kauppinen|   x h | 
 | Studing subject | Nerja Kreivi-Kauppinen|   x h |
 | Git creation    | Juha Paaso            |10 x h | 
-| Wiki update     | Juha Paaso            |   x h | 
+| Wiki update     | Juha Paaso            | 2 x h | 
+| Studing subject | Juha Paaso            | 8 x h |
