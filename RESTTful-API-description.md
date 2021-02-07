@@ -264,9 +264,9 @@ Write here your text*
 ## Resources allocation
 |**    Task    ** | **     Student      **|**Estimated time**|
 |:--------------: |:---------------------:|:----------------:|
-| Git setup       | Merja Kreivi-Kauppinen|   x h | 
-| Wiki update     | Merja Kreivi-Kauppinen|   x h | 
-| Studing subject | Nerja Kreivi-Kauppinen|   x h |
-| Git creation    | Juha Paaso            |10 x h | 
-| Wiki update     | Juha Paaso            | 2 x h | 
+| Git setup       | Merja Kreivi-Kauppinen| 10 x h | 
+| Wiki update     | Merja Kreivi-Kauppinen| 4 x h | 
+| Studing subject | Merja Kreivi-Kauppinen| 6 x h |
+| Git creation    | Juha Paaso            | 10 x h | 
+| Wiki update     | Juha Paaso            | 10 x h | 
 | Studing subject | Juha Paaso            | 8 x h |
