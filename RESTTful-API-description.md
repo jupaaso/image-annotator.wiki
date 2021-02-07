@@ -207,7 +207,7 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Image-Annotator Client Application is image data visualization tool used by humans that does more than just annotates and labels image data. This app uses all IA REST API resources benefitting all aspects of the IA REST API. Human imports desired image into client either from the web or from existing database, creates annotation which can be for example description on the image, or labels the image, and then send request for IA REST API to add the image into selected database, including image collection id or annotation table id, and including created annotation or created label. This app can utilize also other conceptual functionalities or IA REST API.   Write here your text*
+:pencil2: * Image-Annotator Client Application is image data visualization tool used by humans that does more than just annotates and labels image data. This app uses all IA REST API resources benefitting all aspects of the IA REST API. Human imports desired image into client either from the web or from existing database, creates annotation which can be for example description on the image, or labels the image, and then send request for IA REST API to add the image into selected database, including image collection id or annotation table id, and including created annotation or created label. This app can utilize also other conceptual functionalities or IA REST API.   Write here your text*
 
 Canto, image management and organization system is another app that could utilize some of IA REST API functionalities.  [Link to Canto](https://www.canto.com/features/organize/)  TAMA CANTO JUTTU PITAA KYLL POISTAA
 
