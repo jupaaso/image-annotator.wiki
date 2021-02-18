@@ -116,7 +116,9 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 ||||||| 
 ||||||| 
 
-:pencil2: *![Database with relations IMAGE](https://drive.google.com/file/d/14vZDHGcG3sDRgI7hQpH0VyKQzMPOetGJ/view?usp=sharing)Do not forget to include a diagram presenting the relations*
+:pencil2: *![Database with relations IMAGE](https://drive.google.com/file/d/14vZDHGcG3sDRgI7hQpH0VyKQzMPOetGJ/view?usp=sharing)
+
+Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
 ---
