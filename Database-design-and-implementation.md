@@ -135,7 +135,7 @@ Table 6 describes the users that have annotated images. Every user has id, name,
 Table 7 describes how private photos can be categorized and annotated for the purpose of family slide show. Every photo has date and location attributes, whether there is a person in the photo attribute, attribute for person name, attribute for free text and for the value of the photo. photo_slideshow attribute is used for marking photos for that purpose. Evey photo has it's photo_id which is the primary key.
 
 :pencil2: *
-
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-ER-model.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-ER-model.jpg)
 Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
