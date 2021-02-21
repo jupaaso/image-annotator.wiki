@@ -117,6 +117,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 ![](https://github.com/jupaaso/image-annotator/commit/a3d5ea1fdfe70b348797b3c0ac812a5f6a599766)
 https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_1.jpg
 
+
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 ||||||| 
 ||||||| 
@@ -124,6 +125,8 @@ https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_1.jpg
 
 :pencil2: *![Database with relations IMAGE](https://drive.google.com/file/d/14vZDHGcG3sDRgI7hQpH0VyKQzMPOetGJ/view?usp=sharing)
 [Database with Relations IMAGE LINK](https://drive.google.com/file/d/14vZDHGcG3sDRgI7hQpH0VyKQzMPOetGJ/view?usp=sharing)
+
+https://github.com/jupaaso/image-annotator/commit/d02aa4272af90bc2c18f2c3b1d911d36b1871f4d
 
 Do not forget to include a diagram presenting the relations*
 
