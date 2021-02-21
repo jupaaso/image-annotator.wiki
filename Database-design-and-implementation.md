@@ -119,6 +119,7 @@ https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_1.jpg
 
 https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_2.jpg
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_2.jpg)
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_3.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_3.jpg)
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 ||||||| 
 ||||||| 
