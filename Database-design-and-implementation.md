@@ -111,11 +111,12 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 *** Table 1. IMAGE ***
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-
-Collection of social media images contain information when collected image is created, what is the source of image, and who has collected it into this collection.   
+ 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_1.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_1.jpg)
+Table 1 describes a collection of social media images. Every image contains information when collected image is created, what is the source of image, and who has collected it into the collection. Every single image has it's own unique id which is the primary key of the table. Every image has user_id as a foreign key pointing to the USER-table. 
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_2.jpg)
+From the collection of social media images some images has been annotated, and table 2 describes the collection of these annotated images. Every single image contains information whether the annotated image is meme and who has made that decision. Every imane has it's own unique id which is the primary key of the table. Every image has user_id and image_id as foreign keys pointing to USER-table and IMAGE-table.
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_3.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_3.jpg)
 
