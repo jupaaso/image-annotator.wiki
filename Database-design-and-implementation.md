@@ -111,11 +111,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| image id| Int     | automatic nbr  | unique image id |
-| date taken | Date | calendar date and time | date/time when image taken |
-| date collected | Date | calendar data and time | date when image cloolected |
-| source of collection | String | None | source where image copied | 
- collected by | String | None | identified to person who collected this image |
+|         |         |                |               |                    |          |
 
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 ||||||| 
