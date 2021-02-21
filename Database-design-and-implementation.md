@@ -108,7 +108,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 ---
 
 :pencil2: *The table can have the following structure*
-
+*** Table 1. IMAGE ***
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | Attribute  | Atribute type   | Attribute values       | Attribute description   |  Unique, default, or something alse  |  Keys and foreign keys |
