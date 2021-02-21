@@ -269,10 +269,11 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 
 ---
 ## Resources allocation 
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|**       Task      ** | **Student**|**Estimated time**|
+|:-------------------: |:----------:|:----------------:|
+|Database design       | Merja      |          h       | 
+|Database documentation| Merja      |          h       | 
+|Database documentation| Juha       |          h       | 
+|SW implementation     | Merja      |          h       | 
+|SW testing            | Merja      |          h       | 
+|Solving issues        | Juha       |          h       | 
