@@ -117,7 +117,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 ![](https://github.com/jupaaso/image-annotator/commit/a3d5ea1fdfe70b348797b3c0ac812a5f6a599766)
 https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_1.jpg
 
-
+https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_2.jpg
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_2.jpg)
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 ||||||| 
 ||||||| 
