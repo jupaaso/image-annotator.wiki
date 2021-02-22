@@ -114,17 +114,10 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
  
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table-1.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table-1.jpg)
-Table 1 describes a collection of social media images. Every image contains information when collected image is created, what is the source of image, and who has collected it into the collection. Every single image has it's own unique id which is the primary key of the table. Every image has user_id as a foreign key pointing to the USER-table. 
+Table 1 describes a collection of social media images. Every image contains information when collected image is created, what is the file name of image, also image file as binary and as ascii, and the name of image location and who has collected it into the collection. Every single image has it's own unique id which is the primary key of the table. Every image has user_id as a foreign key pointing to the USER-table. 
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table-2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table-2.jpg)
-From the collection of social media images some images has been annotated, and table 2 describes the collection of these annotated images. Every single image contains information whether the annotated image is meme and who has made that decision. Every image has it's own image_anno_id which is the primary key of the table. Every image has user_id and image_id as foreign keys pointing to USER-table and IMAGE-table.
-
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_3.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_3.jpg)
-Table 3 describes information of annotated images containing a meme (image_meme_class='1'). Every meme image contains information whether the meme has text, and what are the class 3A and 3B meme polarities, and whether meme is hate speech. Every image has it's own meme_anno_id which is the primary key of the table. Every image has user_id and image_anno_id as foreign keys pointing to USER and IMAGE tables.
-
-Table 4 describes information of images categorized to contain hate speech (meme_HS_class='1'). Every hate speech image contains information how negative the image is. Every image has it own meme_HS_id which is the primary key of the table. Every image has user_id and meme_anno_id as foreign keys pointing to USER and MEME_ANNOTATION tables.
-
-Table 5 is optional table. It describes information of images containing meme as text. 
+From the collection of social media images some images have been annotated, and table 2 describes the collection of these annotated images. Every single image contains information whether the annotated image is meme (meme_class='1'), whether it contains hate speech (HS_class='1'), whether it contains text (text_class='1'), what are the class A and B meme polarities, how strong the hate speech is or how negative, what is the hate speech category, what is the meme text in image, what is the meme text language and who has made this annotation. Every image has it's own id which is the primary key of the table. Every image has user_id and image_id as foreign keys pointing to USER-table and IMAGE_CONTENT-table.
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_6.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_6.jpg)
 Table 6 describes the users that have annotated images. Every user has id, name, nick name and password. Every user has it's own user_id which is the primary key of the table. 
@@ -133,6 +126,9 @@ Table 6 describes the users that have annotated images. Every user has id, name,
 Table 7 describes how private photos can be categorized and annotated for the purpose of family slide show. Every photo has date and location attributes, whether there is a person in the photo attribute, attribute for person name, attribute for free text and for the value of the photo. photo_slideshow attribute is used for marking photos for that purpose. Evey photo has it's photo_id which is the primary key.
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table-5.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table-5.jpg)
+
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_6.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-Table_6.jpg)
+Table 6 describes the users that have annotated images. Every user has id, name, nick name and password. Every user has it's own user_id which is the primary key of the table. 
 
 :pencil2: *
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-ER-model.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-ER-model.jpg)
