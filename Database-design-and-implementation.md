@@ -267,7 +267,11 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |:-------------------: |:----------:|:----------------:|
 |Database design       | Merja      |          h       | 
 |Database documentation| Merja      |          h       | 
-|Database documentation| Juha       |          h       | 
 |SW implementation     | Merja      |          h       | 
 |SW testing            | Merja      |          h       | 
-|Solving issues        | Juha       |          h       | 
+|Solving issues        | Merja      |          h       |
+|Database design       | Juha       |        5 h       |
+|Database documentation| Juha       |       10 h       |
+|SW implementation     | Juha       |       10 h       |
+|SW testing            | Juha       |        5 h       |
+|Solving issues        | Juha       |       30 h       | 
