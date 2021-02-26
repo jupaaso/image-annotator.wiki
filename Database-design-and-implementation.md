@@ -129,7 +129,7 @@ Table 4 describes how private photos can be categorized and annotated for the pu
 Table 6 describes the users that have annotated images. Every user has id, name, nick name and password. Every user has it's own user_id which is the primary key of the table. 
 
 :pencil2: *
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-ER-model_new.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-ER-model_new.jpg)
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-ER-diagram_V2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-ER-diagram_V2.jpg)
 Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
