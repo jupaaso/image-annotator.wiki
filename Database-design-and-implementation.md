@@ -265,11 +265,11 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**       Task      ** | **Student**|**Estimated time**|
 |:-------------------: |:----------:|:----------------:|
-|Database design       | Merja      |          h       | 
-|Database documentation| Merja      |          h       | 
-|SW implementation     | Merja      |          h       | 
-|SW testing            | Merja      |          h       | 
-|Solving issues        | Merja      |          h       |
+|Database design       | Merja      |        2 h       | 
+|Database documentation| Merja      |        3 h       | 
+|SW implementation     | Merja      |       20 h       | 
+|SW testing            | Merja      |       20 h       | 
+|Solving issues        | Merja      |        5 h       |
 |Database design       | Juha       |        5 h       |
 |Database documentation| Juha       |       10 h       |
 |SW implementation     | Juha       |       10 h       |
