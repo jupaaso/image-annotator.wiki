@@ -114,6 +114,7 @@ You can get a maximum of 2.5 points after completing this section.
 ---
 
 :pencil2: *This table might serve you as a guide*
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions.jpg)
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
