@@ -122,7 +122,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 
 :pencil2: *Draw here your state machine diagram*
-
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map.jpg)
 
 
 ## Uniform interface
