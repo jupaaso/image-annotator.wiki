@@ -114,7 +114,7 @@ You can get a maximum of 2.5 points after completing this section.
 ---
 
 :pencil2: *This table might serve you as a guide*
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions.jpg)
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v2.jpg)
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
@@ -160,7 +160,7 @@ You can get a maximum of 0.75 points after completing this section.
 ___
 
 :pencil2: *This table might serve you as a guide*
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST.jpg)
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v2.jpg)
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Resource Name 1|||||| 
