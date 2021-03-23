@@ -114,12 +114,7 @@ You can get a maximum of 2.5 points after completing this section.
 ---
 
 :pencil2: *This table might serve you as a guide*
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v2.jpg)
-
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v3.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v3.jpg)
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -160,14 +155,8 @@ You can get a maximum of 0.75 points after completing this section.
 ___
 
 :pencil2: *This table might serve you as a guide*
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v2.jpg)
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v3.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v3.jpg)
+
 
 
 
@@ -243,7 +232,7 @@ You can get a maximum of 13.75 points in this section:
 
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
+[https://github.com/jupaaso/image-annotator/blob/master/apiary.apib](https://github.com/jupaaso/image-annotator/blob/master/apiary.apib)
 
 
 ## REST conformance
@@ -256,6 +245,14 @@ You can get a maximum of 13.75 points in this section:
 
 <bloquote>
 Explain briefly how your API meets REST principles. Focus specially in the four principles: <strong>Addressability, Uniform interface, Connectedness, Statlessness</strong>
+
+<strong>Addressability:</strong> For every resource in our API we have created uniform resource identifier (URI). That URI can be copied, pasted and distributed. Using the resource URI, we or anybody else having the same URI using HTTP request method can access our server data.
+
+<strong>Uniform resource Interface:</strong> Each resource in our API has a URI. For example “User Collection” resource has “/api/users/” URI. The URIs are uniform, so that when copied, pasted or distributed, anyone who has it, can access the resource representation. Our API uses same methods with the same meaning than any other REST API.
+
+<strong>Statelessness:</strong> Our REST API’s application state is statelessness. We can use HTTP requests to retrieve data from server, but every HTTP request happens in complete isolation, as the server never operates based on information from previous requests. Our server does not store application state. Application state lives in client, not on server. 
+
+<strong>Connectedness:</strong> Sour resources contain links to other resources, so our API resources are connected to each other. In the resources there are relations to other resources. Example resource users which have “/api/users/” URI has link to “/api/photoannotations/” as an example. 
 
 </bloquote>
 
