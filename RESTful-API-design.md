@@ -235,6 +235,7 @@ You can get a maximum of 13.75 points in this section:
 
 [https://github.com/jupaaso/image-annotator/blob/master/apiary.apib](https://github.com/jupaaso/image-annotator/blob/master/apiary.apib)
 
+[https://imageannotator.docs.apiary.io/#](https://imageannotator.docs.apiary.io/#)
 
 ## REST conformance
 
@@ -291,7 +292,7 @@ You can get a maximum of 8.0 points in this section:
 
 <strong>Statelessness:</strong> Our REST API’s application state is statelessness. We can use HTTP requests to retrieve data from server, but every HTTP request happens in complete isolation, as the server never operates based on information from previous requests. Our server does not store application state. Application state lives in client, not on server. 
 
-<strong>Connectedness:</strong> Sour resources contain links to other resources, so our API resources are connected to each other. In the resources there are relations to other resources. Example resource users which have “/api/users/” URI has link to “/api/photoannotations/” as an example. 
+<strong>Connectedness:</strong> Our resources contain links to other resources, so our API resources are connected to each other. In the resources there are relations to other resources. Example resource users which have “/api/users/” URI has link to “/api/photoannotations/” as an example. 
 
 
 ## Resources allocation
