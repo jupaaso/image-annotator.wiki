@@ -113,11 +113,11 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
+:pencil2: Table. The resource, resource URL and resource description of Image Annotator API.
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v3.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v3.jpg)
 
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: Picture. The state diagram of Image Annotation API.
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20mappi.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20mappi.jpg)
 
 ## Uniform interface
@@ -154,7 +154,7 @@ You can get a maximum of 0.75 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
+:pencil2: Table. The resource action requests of Image Annotator API.
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v3.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v3.jpg)
 
 
@@ -297,9 +297,9 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Diagram  | Merja      |        h         | 
-|Tables   | Merja      |        h         | 
-|Apiary   | Merja      |        h         | 
+|Diagram  | Merja      |      5 h         | 
+|Tables   | Merja      |      3 h         | 
+|Apiary   | Merja      |     10 h         | 
 |Diagram  | Juha       |      6 h         | 
 |Tables   | Juha       |      4 h         | 
 |Apiary   | Juha       |     14 h         |
