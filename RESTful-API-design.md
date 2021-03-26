@@ -114,11 +114,11 @@ You can get a maximum of 2.5 points after completing this section.
 ---
 
 :pencil2: Table. The resource, resource URL and resource description of Image Annotator API.
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v3.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v3.jpg)
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v4.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v4.jpg)
 
 
 :pencil2: Picture. The state diagram of Image Annotation API.
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20mappi.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20mappi.jpg)
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v4.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v4.jpg)
 
 ## Uniform interface
 
@@ -155,7 +155,7 @@ You can get a maximum of 0.75 points after completing this section.
 ___
 
 :pencil2: Table. The resource action requests of Image Annotator API.
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v3.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v3.jpg)
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v4.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v4.jpg)
 
 
 
