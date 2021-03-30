@@ -112,19 +112,22 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
- 
+
+
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--1_v21.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--1_v21.jpg)
 Table 1 describes a collection of social media images. Every image contains information when collected image is created, what is the file name of the image, also image file as binary and as ascii, and the name of image location and who has collected it into the collection. Every single image has it's own unique id which is the primary key of the table. Every image has user_id as a foreign key pointing to the USER-table. 
 
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--2_v2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--2_v2.jpg)
-From the collection of social media images some images have been annotated, and table 2 describes the collection of these annotated images. Every single image contains information whether the annotated image is meme (meme_class='1'), whether it contains hate speech (HS_class='1'), whether it contains text (text_class='1'), what are the class A and B meme polarities, how strong the hate speech is or how negative, what is the hate speech category, what is the meme text in image, what is the meme text language and who has made this annotation. Every image has it's own id which is the primary key of the table. Every image has user_id and image_id as foreign keys pointing to USER-table and IMAGE_CONTENT-table.
-
-
 Table 3 describes a collection of private photos. Every photo contains information when photo is created, what is the file name of the photo, also photo file as binary and as ascii, and the name of photo location and who has collected it into the collection. Every single image has it's own unique id which is the primary key of the table. Every image has user_id as a foreign key pointing to the USER-table.
+
+
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table2_ImageAnnotation_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table2_ImageAnnotation_v6.JPG)
+
+Table 2 describes the collection of annotations of social media images. Every image contains information whether the image is meme (meme_class='1'), contains hate speech (HS_class='1'), or contains text (text_class='1'). The polarity class A and B classifiers provide possibility to define positivity-neutral-negativity class for image. HS strength classifier classify image according to how strong or how negative the hate speech is. HS category provides possibility to define hate speech category - categories provided below. Text attribute provides possibility to write text shown on image. Text language category provides possibility to define language category for text on image - categories provided below. Every annotation has id which is the primary key of the table. Every image has user_id and image_id as foreign keys pointing to User and ImageContent tables.
+
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table3_PhotoAnnotation_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table3_PhotoAnnotation_v6.JPG)
 
-Table 3 describes how private photos can be categorized and annotated for the purpose of family slide show. Every single photo has attribute information whether there are persons in the photo, person names as text, a comment of persons in the photo, and also a free overall comment of the photo as text, positivity class of the photo, and finally slideshow class boolean attribute for marking photos that are worth for family slide show. Evey photo has id as the primary key. Every photo has user_id and photo_id as foreign keys pointing to User and ImageContent -tables.
+Table 3 describes how private photos can be categorized and annotated for the purpose of family slide show. Every single photo has attribute information whether there are persons in the photo, person names as text, a comment of persons in the photo, and also a free overall comment of the photo as text, positivity class of the photo, and finally slideshow class boolean attribute for marking photos that are worth for family slide show. Evey photo has id as the primary key. Every photo has user_id and photo_id as foreign keys pointing to User and ImageContent tables.
 
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table4_Users_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table4_Users_v6.JPG)
