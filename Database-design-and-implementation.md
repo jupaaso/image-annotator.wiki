@@ -114,25 +114,26 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 
 
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--1_v21.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--1_v21.jpg)
-Table 1 describes a collection of social media images. Every image contains information when collected image is created, what is the file name of the image, also image file as binary and as ascii, and the name of image location and who has collected it into the collection. Every single image has it's own unique id which is the primary key of the table. Every image has user_id as a foreign key pointing to the USER-table. 
 
-Table 3 describes a collection of private photos. Every photo contains information when photo is created, what is the file name of the photo, also photo file as binary and as ascii, and the name of photo location and who has collected it into the collection. Every single image has it's own unique id which is the primary key of the table. Every image has user_id as a foreign key pointing to the USER-table.
+Table 1 describes a collection of private photographs and social media images. Every photo and image contains information when collected image is created (publish date), what is the file name of the photo/image, photo/image file as binary file and ascii file, the path and name of loaded photo/image folder as location attribute, and who has loaded photos/images to the collection. Every photo/image has own unique id as the primary key of the table. Every photo/image has user_id as a foreign key pointing to the User table. Attribute is_private provides boolean class to define if an item is private photograph (1) or public social media image (0), default is (1). Date attribute defines the date and time when photo/image entry was created.
 
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table1_ImageContent_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table1_ImageContent_v6.JPG)
 
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table2_ImageAnnotation_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table2_ImageAnnotation_v6.JPG)
 
 Table 2 describes the collection of annotations of social media images. Every image contains information whether the image is meme (meme_class='1'), contains hate speech (HS_class='1'), or contains text (text_class='1'). The polarity class A and B classifiers provide possibility to define positivity-neutral-negativity class for image. HS strength classifier classify image according to how strong or how negative the hate speech is. HS category provides possibility to define hate speech category - categories provided below. Text attribute provides possibility to write text shown on image. Text language category provides possibility to define language category for text on image - categories provided below. Every annotation has id which is the primary key of the table. Every image has user_id and image_id as foreign keys pointing to User and ImageContent tables.
 
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table2_ImageAnnotation_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table2_ImageAnnotation_v6.JPG)
 
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table3_PhotoAnnotation_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table3_PhotoAnnotation_v6.JPG)
 
 Table 3 describes how private photos can be categorized and annotated for the purpose of family slide show. Every single photo has attribute information whether there are persons in the photo, person names as text, a comment of persons in the photo, and also a free overall comment of the photo as text, positivity class of the photo, and finally slideshow class boolean attribute for marking photos that are worth for family slide show. Evey photo has id as the primary key. Every photo has user_id and photo_id as foreign keys pointing to User and ImageContent tables.
 
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table3_PhotoAnnotation_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table3_PhotoAnnotation_v6.JPG)
+
+
+Table 4 describes database table design for registered users that can load and annotate images. Every user has id, name and password. User id is the primary key of the table. (User nick name was not implemented.) 
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table4_Users_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table4_Users_v6.JPG)
 
-Table 4 describes database table design for registered users that can load and annotate images. Every user has id, name and password. User id is the primary key of the table. (User nick name was not implemented.) 
 
 
 :pencil2:  ER diagrams present the relations of SQLite database
@@ -148,6 +149,7 @@ Picture 2. Large entity relationship diagram of Image Annotator database.
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_ER_diagram_dbdesign_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_ER_diagram_dbdesign_v6.JPG)
 
 Picture 3. Entity relationship diagram of Image Annotator database created with DB Designer. Database design was implemented in SQLite database style (since this option was available at DB Designer).
+
 
 
 ## Database implementation
