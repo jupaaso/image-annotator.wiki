@@ -124,7 +124,8 @@ Table 3 describes a collection of private photos. Every photo contains informati
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table3_PhotoAnnotation_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table3_PhotoAnnotation_v6.JPG)
 
-Table 3 describes how private photos can be categorized and annotated for the purpose of family slide show. Every single photo has attribute information whether there are persons in the photo, person names as text, a comment of persons in the photo, and also a free overall comment of the photo as text, positivity class of the photo, and finally slideshow binary attribute for marking photos that are worth for family slideshow. Evey photo has it's id which is the primary key.Every image has user_id and photo_id as foreign keys pointing to USER-table and PHOTOS-table.
+Table 3 describes how private photos can be categorized and annotated for the purpose of family slide show. Every single photo has attribute information whether there are persons in the photo, person names as text, a comment of persons in the photo, and also a free overall comment of the photo as text, positivity class of the photo, and finally slideshow class boolean attribute for marking photos that are worth for family slide show. Evey photo has id as the primary key. Every photo has user_id and photo_id as foreign keys pointing to User and ImageContent -tables.
+
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table4_Users_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table4_Users_v6.JPG)
 
