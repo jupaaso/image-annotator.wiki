@@ -134,9 +134,16 @@ Table 6 describes the users that have annotated images. Every user has id, name,
 :pencil2:  ER diagrams present the relations of SQLite database
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_ER_diagram_small_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_ER_diagram_small_v6.JPG)
-Picture 6. Small entity relationship diagram of Image Annotator database.
 
+Picture 1. Small entity relationship diagram of Image Annotator database.
 
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_ER_diagram_large_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_ER_diagram_large_v6.JPG)
+
+Picture 2. Large entity relationship diagram of Image Annotator database.
+
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_ER_diagram_dbdesign_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_ER_diagram_dbdesign_v6.JPG)
+
+Picture 3. Entity relationship diagram of Image Annotator database created with DB Designer. Database design was implemented in SQLite database style (since this option was available at DB Designer).
 
 
 ## Database implementation
