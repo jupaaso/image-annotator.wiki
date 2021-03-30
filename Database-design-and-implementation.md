@@ -124,6 +124,10 @@ Table 2 describes the collection of annotations of social media images. Every im
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table2_ImageAnnotation_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table2_ImageAnnotation_v6.JPG)
 
+Hate Speech (HS) categories: national, immigration, foreign, ethnic, religion, opinion, group, politics, health, sexual, socialMedia, socioeconomicStatus, appearance, gender, women, men, work, violence, family, swear, bully, troll, coded, idiom, joke, symbolic, other
+
+Language categories: finnish, english, swedish, sami, russia, estonian, french, german, spanish, other
+
 
 Table 3 describes how private photos can be categorized and annotated for the purpose of family slide show. Every single photo has attribute information whether there are persons in the photo, person names as text, a comment of persons in the photo, and also a free overall comment of the photo as text, positivity class of the photo, and finally slideshow class boolean attribute for marking photos that are worth for family slide show. Evey photo has id as the primary key. Every photo has user_id and photo_id as foreign keys pointing to User and ImageContent tables.
 
