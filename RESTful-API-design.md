@@ -118,7 +118,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 
 :pencil2: Picture. The state diagram of Image Annotation API.
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v41.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v41.jpg)
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v5.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v5.jpg)
 
 ## Uniform interface
 
