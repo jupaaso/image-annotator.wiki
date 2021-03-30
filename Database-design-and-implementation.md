@@ -113,10 +113,10 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
  
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--1.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--1.jpg)
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--1_v2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--1_v2.jpg)
 Table 1 describes a collection of social media images. Every image contains information when collected image is created, what is the file name of the image, also image file as binary and as ascii, and the name of image location and who has collected it into the collection. Every single image has it's own unique id which is the primary key of the table. Every image has user_id as a foreign key pointing to the USER-table. 
 
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--2.jpg)
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--2_v2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--2_v2.jpg)
 From the collection of social media images some images have been annotated, and table 2 describes the collection of these annotated images. Every single image contains information whether the annotated image is meme (meme_class='1'), whether it contains hate speech (HS_class='1'), whether it contains text (text_class='1'), what are the class A and B meme polarities, how strong the hate speech is or how negative, what is the hate speech category, what is the meme text in image, what is the meme text language and who has made this annotation. Every image has it's own id which is the primary key of the table. Every image has user_id and image_id as foreign keys pointing to USER-table and IMAGE_CONTENT-table.
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--3.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--3.jpg)
