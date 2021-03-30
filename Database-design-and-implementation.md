@@ -126,11 +126,18 @@ Table 3 describes a collection of private photos. Every photo contains informati
 Table 4 describes how private photos can be categorized and annotated for the purpose of family slide show. Every single photo has attribute information whether there are persons in the photo, person names as text, a comment of persons in the photo, and also a free overall comment of the photo as text, positivity class of the photo, and finally slideshow binary attribute for marking photos that are worth for family slideshow. Evey photo has it's id which is the primary key.Every image has user_id and photo_id as foreign keys pointing to USER-table and PHOTOS-table.
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--4_v2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--4_v2.jpg)
+
+
+
 Table 6 describes the users that have annotated images. Every user has id, name, nick name and password. Every user has it's own user_id which is the primary key of the table. 
 
-:pencil2: *
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-ER-diagram_V2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-ER-diagram_V2.jpg)
-Do not forget to include a diagram presenting the relations*
+:pencil2:  ER diagrams present the relations of SQLite database
+
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_ER_diagram_small_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_ER_diagram_small_v6.JPG)
+Picture 6. Small entity relationship diagram of Image Annotator database.
+
+
+
 
 ## Database implementation
 ---
