@@ -122,14 +122,14 @@ From the collection of social media images some images have been annotated, and 
 
 Table 3 describes a collection of private photos. Every photo contains information when photo is created, what is the file name of the photo, also photo file as binary and as ascii, and the name of photo location and who has collected it into the collection. Every single image has it's own unique id which is the primary key of the table. Every image has user_id as a foreign key pointing to the USER-table.
 
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--3_v2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--3_v2.jpg)
-Table 4 describes how private photos can be categorized and annotated for the purpose of family slide show. Every single photo has attribute information whether there are persons in the photo, person names as text, a comment of persons in the photo, and also a free overall comment of the photo as text, positivity class of the photo, and finally slideshow binary attribute for marking photos that are worth for family slideshow. Evey photo has it's id which is the primary key.Every image has user_id and photo_id as foreign keys pointing to USER-table and PHOTOS-table.
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table3_PhotoAnnotation_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table3_PhotoAnnotation_v6.JPG)
 
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--4_v2.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL2-table--4_v2.jpg)
+Table 3 describes how private photos can be categorized and annotated for the purpose of family slide show. Every single photo has attribute information whether there are persons in the photo, person names as text, a comment of persons in the photo, and also a free overall comment of the photo as text, positivity class of the photo, and finally slideshow binary attribute for marking photos that are worth for family slideshow. Evey photo has it's id which is the primary key.Every image has user_id and photo_id as foreign keys pointing to USER-table and PHOTOS-table.
 
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table4_Users_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL2_Table4_Users_v6.JPG)
 
+Table 4 describes database table design for registered users that can load and annotate images. Every user has id, name and password. User id is the primary key of the table. (User nick name was not implemented.) 
 
-Table 6 describes the users that have annotated images. Every user has id, name, nick name and password. Every user has it's own user_id which is the primary key of the table. 
 
 :pencil2:  ER diagrams present the relations of SQLite database
 
