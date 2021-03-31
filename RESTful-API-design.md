@@ -113,12 +113,33 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: Table. The resource, resource URL and resource description of Image Annotator API.
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v4.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20descriptions_v4.jpg)
+:pencil2: 
 
+Picture 4 represents resource hierarchy of Image Annotator API with URI tree.
 
-:pencil2: Picture. The state diagram of Image Annotation API.
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v5.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v5.jpg)
+
+Picture 4. The resource hierarchy of Image Annotation API.
+
+
+Picture 5 represents state diagram of Image Annotator API, whereas each resource is a state, and each state transition is described with an arrow and definition. 
+
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v5.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v5.jpg)
+
+Picture 5. The state diagram of Image Annotation API.
+
+
+:pencil2: 
+
+Table 6 represents Image Annotator API resources, resource URLs and resource descriptions.
+
+Table 6. The resource, resource URL and resource description of Image Annotator API.
+
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_resourceTable_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_resourceTable_v6.JPG)
+
+
+
+
 
 ## Uniform interface
 
