@@ -118,6 +118,7 @@ You can get a maximum of 2.5 points after completing this section.
 Picture 4 represents resource hierarchy of Image Annotator API with URI tree.
 
 ![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_URItree_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_URItree_v6.JPG)
+
 Picture 4. The resource hierarchy of Image Annotation API.
 
 
