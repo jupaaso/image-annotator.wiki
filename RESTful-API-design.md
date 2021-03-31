@@ -321,8 +321,8 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Diagram  | Merja      |      5 h         | 
-|Tables   | Merja      |      3 h         | 
+|Diagram  | Merja      |      7 h         | 
+|Tables   | Merja      |      5 h         | 
 |Apiary   | Merja      |     10 h         | 
 |Diagram  | Juha       |      6 h         | 
 |Tables   | Juha       |      4 h         | 
