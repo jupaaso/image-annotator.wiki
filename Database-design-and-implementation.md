@@ -290,7 +290,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |**       Task      ** | **Student**|**Estimated time**|
 |:-------------------: |:----------:|:----------------:|
 |Database design       | Merja      |        2 h       | 
-|Database documentation| Merja      |        3 h       | 
+|Database documentation| Merja      |       11 h       | 
 |SW implementation     | Merja      |       20 h       | 
 |SW testing            | Merja      |       20 h       | 
 |Solving issues        | Merja      |        5 h       |
