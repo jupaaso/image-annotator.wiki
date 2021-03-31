@@ -173,8 +173,12 @@ You can get a maximum of 0.75 points after completing this section.
 
 ___
 
-:pencil2: Table. The resource action requests of Image Annotator API.
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v4.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Resource%20HTTPS%20methods%20for%20REST_v4.jpg)
+:pencil2: 
+
+Table 7 represents Image Annotator API resources, resource URLs and resource action requests.
+
+Table 7. The resource action requests of Image Annotator API.
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_requestTable_v6.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_requestTable_v6.JPG)
 
 
 
