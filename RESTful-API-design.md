@@ -125,7 +125,7 @@ Picture 4. The resource hierarchy of Image Annotation API.
 
 Picture 5 represents state diagram of Image Annotator API, whereas each resource is a state, and each state transition is described with an arrow and definition. 
 
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v5.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v5.jpg)
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v6.jpg](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_API%20state%20machine%20diagram%20map_v6.jpg)
 Picture 5. The state diagram of Image Annotation API.
 
 
