@@ -206,12 +206,25 @@ In this section you can get a maximum of <strong>12</strong> points:
 ---
 :pencil2: *You do not need to write anything in this section, just complete the implementation.*
 
-## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
 
+## Resources allocation 
+|**       Task      ** | **Student**|**Estimated time**|
+|:-------------------: |:----------:|:----------------:|
+|Studying	           | Merja      |        8 h       | 
+|Wiki update           | Merja      |        2 h       | 
+|Code package setup    | Merja      |       16 h       | 
+|SW implementation     | Merja      |       14 h       | 
+|db test               | Merja      |       10 h       | 
+|resource test         | Merja      |       10 h       | 
+|Apiary update         | Merja      |        0 h       | 
+|Solving issues        | Merja      |        4 h       |
+|                      |            |                  |
+|Studying	           | Juha       |          h       | 
+|Wiki update           | Juha       |          h       | 
+|Code package setup    | Juha       |          h       | 
+|SW implementation     | Juha       |          h       | 
+|db test               | Juha       |          h       | 
+|resource test         | Juha       |          h       | 
+|Apiary update         | Juha       |          h       | 
+|Solving issues        | Juha       |          h       |
 
