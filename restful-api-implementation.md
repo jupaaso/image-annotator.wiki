@@ -77,6 +77,14 @@ A list of all implemented resources. Consider that not all resources that you ha
 :pencil2: *Write here your text*
 
 
+Table 8 represents resources and requests of Image Annotator API that are implemented and supported on source code.
+
+Table 8. Resources and requests that are implemented and supported by source code.
+
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL4_Implemented_resources_and_requests.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL4_Implemented_resources_and_requests.JPG)
+
+
+
 
 ## Resources implementation
 <details>
