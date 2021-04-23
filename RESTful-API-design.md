@@ -182,8 +182,8 @@ Table 7. The resource action requests of Image Annotator API.
 
 Table 8. represent resources and requests that are implemented and supported by source code.
 
-Table 8. Resources and requests that are implemented abd supported by source code.
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Table8_resources and requests implemented.JPG](https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Table8_resources and requests implemented.JPG)
+Table 8. Resources and requests that are implemented and supported by source code.
+![https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Table8_resources and requests implemented.JPG(https://github.com/jupaaso/image-annotator/blob/master/images/DL3_Table8_resources and requests implemented.JPG)
 
 ## API design
 
