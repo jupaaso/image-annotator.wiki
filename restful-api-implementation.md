@@ -220,7 +220,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |Solving issues        | Merja      |        4 h       |
 |                      |            |                  |
 |Studying	       | Juha       |        4 h       | 
-|Wiki update           | Juha       |          h       | 
+|Wiki update           | Juha       |        1 h       | 
 |Code package setup    | Juha       |          h       | 
 |SW implementation     | Juha       |          h       | 
 |db test               | Juha       |       16 h       | 
