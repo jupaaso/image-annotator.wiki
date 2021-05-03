@@ -219,12 +219,12 @@ In this section you can get a maximum of <strong>12</strong> points:
 |Apiary update         | Merja      |        0 h       | 
 |Solving issues        | Merja      |        4 h       |
 |                      |            |                  |
-|Studying	           | Juha       |          h       | 
+|Studying	       | Juha       |        4 h       | 
 |Wiki update           | Juha       |          h       | 
 |Code package setup    | Juha       |          h       | 
 |SW implementation     | Juha       |          h       | 
-|db test               | Juha       |          h       | 
-|resource test         | Juha       |          h       | 
-|Apiary update         | Juha       |          h       | 
+|db test               | Juha       |       16 h       | 
+|resource test         | Juha       |       20 h       | 
+|Apiary update         | Juha       |        3 h       | 
 |Solving issues        | Juha       |          h       |
 
