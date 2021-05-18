@@ -122,7 +122,7 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: After DL1 with API description and DL2 with database implementation, we should have pruned the API resources to minimum acceptable, and also have the database models on that minimum level also. That would not only have reduced the work load on coding significantly but also on database and resource testing. That maybe would not have that huge impact unless we had not faced difficulties with VScode debugging as we did not get that to work with pytest. That leaved too many boogies to several files, like models.py and resources.py. These boogies effected to testing and client development, as constantly new errors in models.py or resources.py needed to be corrected. That created kind of snowball effect.
 
-We did not know how painful it could be to have and deal with images. Our resource test development and coding stopped completely for three of four weeks, as we could not proceed with problems related to image json content, that was needed for testing image post and put methods. We hope that next PWP courses would explain to students what difficulties there can be when dealing with images, and maybe give so instructions or exercises with image handling.
+We did not know how painful it could be to have and deal with images. Our resource test development and coding stopped completely for three of four weeks, as we could not proceed with problems related to image json content, that was needed for testing image post and put methods. We hope that next PWP courses would explain to students what difficulties there can be when dealing with images, and maybe give so instructions or an exercise with image handling.
 
 
 
