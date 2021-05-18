@@ -283,7 +283,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
 ## Resources allocation
-|**Task**       | **Student**|**Estimated time**|
+|**Task**          | Studen|Estimated time|
 | GUI design       | Merja |  xx h|
 | GUI powerpoint   | Merja |     h|
 | SW coding        | Merja |     h| 
@@ -292,5 +292,5 @@ Draw the screen workflow of your client (which are the possible screens that you
 |                  | Merja |     h| 
 | db_tests.py      | Juha  | 16 h|
 | resource_test.py | Juha  | 41 h|  
-| Apiary update    | Juha  | 14 h
+| Apiary update    | Juha  | 14 h|
 | Wiki update      | Juha  |  3 h| 
