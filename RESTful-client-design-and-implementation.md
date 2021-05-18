@@ -204,7 +204,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: [https://github.com/jupaaso/image-annotator/blob/master/images/DL5%20GUI%20Workflow.pdf](https://github.com/jupaaso/image-annotator/blob/master/images/DL5%20GUI%20Workflow.pdf)
-![https://github.com/jupaaso/image-annotator/blob/master/images/DL5%20GUI%20Workflow.pdf](https://github.com/jupaaso/image-annotator/blob/master/images/DL5%20GUI%20Workflow.pdf)
+
 
 ## Client implementation
 
