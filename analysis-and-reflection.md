@@ -165,9 +165,11 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: We did not manage to use VScode debugging with pytest. That lead to many hidden errors in models.py and resources.py files.
+:pencil2: We did not manage to use VScode debugging with pytest. That lead to many hidden errors in utils.py and resources.py files.
 
-We had huge problems with resource_tst.py, as we did not get image post and put methods to work properly.
+We should have chosen GitLab for development environment insted of GitHub, as there project can be all the time connected into GitLab, and debugging works well with VScode. Note! This should be pointed out for students on the coming PWP courses.
+
+We had huge problems with resource_test.py, as we did not get image post and put methods to work properly.
 
 Client development was difficult due to errors in models.py and resource.py files.
 
@@ -217,8 +219,8 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|         | Merja      |        h         | 
-|         | Juha       |      3 h         | 
+|         | Merja      |       1 h        | 
+|         | Juha       |       5 h        | 
 |||| 
 |||| 
 |||| 
