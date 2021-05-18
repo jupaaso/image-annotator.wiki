@@ -52,12 +52,6 @@ You can get a maximum of 15 points after completing this section. More detailed 
 <bloquote>
 You must provide a description of the application. You must clarify which are the goals of the application and why a user would like to use this application. <strong>You must also state what is the functionality provided by the RESTful API used by this application.</strong>
 
-With this application user can add images into application. By opening imported image user can annotate image with comments and remarks. Annotation tool provides defined annotation parameters which are globally used when hate speech images are annotated. This annotation application is for these hate speech images. There is not available any this kind of annotation tool shareware, where image and data which is created during image annotation process is stored into database in a way where database queries can be performed to find certain regularities between images in the database. Application has user recognition with password, and user can have access to one's own material only.
-
-Users will surely appreciate the database system where user's data is securely stored and where database queries can be performed to compare data. Also the predefined annotation parameters that can be used are highly appreciated for sure.
-
-RESTful API provides the functionality for uploading images into ImageAnnotator service as well as for uploading  and retrieving annotation data to/from service.
-
 </bloquote>
 
 </details>
@@ -119,7 +113,7 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text 
+:pencil2:
 With this application user can add images into application. By opening imported image user can annotate image with comments and remarks. Annotation tool provides defined annotation parameters which are globally used when hate speech images are annotated. This annotation application is for these hate speech images. There is not available any this kind of annotation tool shareware, where image and data which is created during image annotation process is stored into database in a way where database queries can be performed to find certain regularities between images in the database. Application has user recognition with password, and user can have access to one's own material only.
 
 Users will surely appreciate the database system where user's data is securely stored and where database queries can be performed to compare data. Also the predefined annotation parameters that can be used are highly appreciated for sure.
@@ -135,9 +129,6 @@ RESTful API provides functionality for image editing and deleting supported by I
 RESTful API provides functionality for imageannotation item upload supported by ImageAnnotationCollection resource.
 
 RESTful API provides functionality for imageannotation item editing and deleting supported by ImageAnnotationItem resource.
-
-*
-
 
 
 ## Client design
