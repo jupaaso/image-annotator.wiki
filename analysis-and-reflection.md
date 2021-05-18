@@ -122,9 +122,9 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: After DL1 with API description and DL2 with database implementation, we should have pruned the API resources to minimum acceptable, and also have the database models on that minimum level also. That would not only have reduced the work load on coding significantly but also on database and resource testing. That maybe would not have that huge impact unless we had not faced difficulties with VScode debugging as we did not get that to work with pytest. That leaved too many boogies to several files, like models.py and resources.py. These boogies effected to testing and client development, as constantly new errors in models.py or resources.py needed to be corrected. That created kind of snowball effect.
 
-We did not know how painful it could be to have and deal with images. Our resource test development and coding stopped completely for three of four weeks, as we could not proceed with problems related to image json content, that was needed for testing image post and put methods. We hope that next PWP courses would explain to students what difficulties there can be when dealing with images, and maybe give so instructions or an exercise with image handling.
+We did not know how painful it could be to have and deal with images. Our resource test development and coding stopped completely for three of four weeks, as we could not proceed with problems related to image json content, that was needed for testing image post and put methods. Now we know that without excellent skills on image handling between API and database, it is better to choose a more simpler subject, and most likely gain better grade with that way. We hope that next PWP courses would explain to students what difficulties there can be when dealing with images, and maybe give so instructions or an exercise with image handling.
 
-
+We noticed at the end of the project that you should implement "nickname" and "is_obsolete" fields into database, when dealing with user accounts. Deleting a user account with these features in database would succeed better. 
 
 ## Comments about the project
 
@@ -161,9 +161,17 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: We did not manage to use VScode debugging with pytest. That lead to many hidden errors in models.py and resources.py files.
 
+We had huge problems with resource_tst.py, as we did not get image post and put methods to work properly.
 
+Client development was difficult due to errors in models.py and resource.py files.
+
+Most easiest part of the project was the apiary documentation. Apiary document is basically quite logical to make, and these are some very useful examples for that. 
+
+Most difficult part was to create resource_test.py. Difficulty was generated from the fact that we did not get VScode debugger to work with pytest, and that there was a major problem with image post and put method implementation. 
+
+Pytest was kind of difficulty itself. It still is not completely clear how to generate the test cases for it. This was the first course where pytest was used, so lack of pre-knowledge did not make it any easier.
 
 ## Comments about the course
 
@@ -205,8 +213,8 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|         | Merja      |        h         | 
+|         | Juha       |      2 h         | 
 |||| 
 |||| 
 |||| 
