@@ -76,7 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text First of all we did not implement personal photo part of the application therefore that would be kind of primary development are. We also did not implement some useful database queries like images-by and imageannotations-by certain user. *
 
 
 
