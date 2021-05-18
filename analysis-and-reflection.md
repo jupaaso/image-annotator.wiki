@@ -214,7 +214,7 @@ Make sincere comments about the course. How this course could be improved? What 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |         | Merja      |        h         | 
-|         | Juha       |      2 h         | 
+|         | Juha       |      3 h         | 
 |||| 
 |||| 
 |||| 
