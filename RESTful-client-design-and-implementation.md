@@ -284,6 +284,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ## Resources allocation
 |**Task**          | Studen|Estimated time|
+|:----------------:|;-----:|:------------:|
 | GUI design       | Merja |    xx h      |
 | GUI powerpoint   | Merja |       h      |
 | SW coding        | Merja |       h      | 
