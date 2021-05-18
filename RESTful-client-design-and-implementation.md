@@ -284,13 +284,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ## Resources allocation
 |**Task**          | Studen|Estimated time|
-| GUI design       | Merja |  xx h|
-| GUI powerpoint   | Merja |     h|
-| SW coding        | Merja |     h| 
-| db_tests.py      | Merja |     h| 
-| resource_tests.py| Merja |     h| 
-|                  | Merja |     h| 
-| db_tests.py      | Juha  | 16 h|
-| resource_test.py | Juha  | 41 h|  
-| Apiary update    | Juha  | 14 h|
-| Wiki update      | Juha  |  3 h| 
+| GUI design       | Merja |    xx h      |
+| GUI powerpoint   | Merja |       h      |
+| SW coding        | Merja |       h      | 
+| db_tests.py      | Merja |       h      | 
+| resource_tests.py| Merja |       h      | 
+|                  | Merja |       h      | 
+| db_tests.py      | Juha  |    16 h      |
+| resource_test.py | Juha  |    41 h      |  
+| Apiary update    | Juha  |    14 h      |
+| Wiki update      | Juha  |     3 h      | 
