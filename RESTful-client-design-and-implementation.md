@@ -166,7 +166,7 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: ![https://github.com/jupaaso/image-annotator/blob/master/images/DL5_Image_Annotator_GUI.jpeg](https://github.com/jupaaso/image-annotator/blob/master/images/DL5_Image_Annotator_GUI.jpeg)*Add your diagrams here*
 
 ### Screen workflow
 
