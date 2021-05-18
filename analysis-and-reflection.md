@@ -76,7 +76,12 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text First of all we did not implement personal photo part of the application therefore that would be kind of primary development are. We also did not implement some useful database queries like images-by and imageannotations-by certain user. *
+:pencil2: 
+As we did not implement personal, private photo part of the application that would be kind of next development area on photo side. Additionally for the photos need to think what would be the best way to proceed with it. Later, after having completed the upload for the photos section (copy paste from image) and also the annotation section (more or less copy paste from image) where photos can be categorized, the next development step would be to create slideshow feature for the client to better present the photos of your choice. 
+
+We also did not implement some useful database queries for the images, like images-by, imageannotations-by, imageannotations-by-image as an example. When image database grows and image count increases these features would much improve the search and comparing of different images and image's annotations. 
+
+As the multiuser environment is not yet clearly presented in our work and that would need some improvements on client and instruction side to show what user can do with other user's annotated images now and how it is planned to be in the future. Just explain and show how users see other's images, and what kind of possibilities they have with those images.
 
 
 
